@@ -105,7 +105,7 @@ export default function LandingPage() {
       </header>
 
       {/* 히어로 섹션 */}
-      <section className="relative overflow-hidden py-24 lg:py-32 bg-gradient-to-b from-emerald-50/70 via-teal-50/30 to-white">
+      <section className="relative overflow-hidden py-10 lg:py-14 bg-gradient-to-b from-emerald-50/70 via-teal-50/30 to-white">
         <div className="max-w-5xl mx-auto px-6 text-center space-y-8">
           <div className="inline-flex items-center space-x-2 bg-emerald-100/80 border border-emerald-200/60 text-cyan-700 px-3.5 py-1.5 rounded-full text-xs font-semibold shadow-sm">
             <Sparkles className="w-3.5 h-3.5 text-cyan-600" />
