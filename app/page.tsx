@@ -194,32 +194,49 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* 문서 포맷 지원 섹션 */}
-      <section id="formats" className="py-20 bg-slate-50 border-y border-slate-100">
-        <div className="max-w-7xl mx-auto px-6">
-          <div className="text-center max-w-2xl mx-auto mb-16 space-y-3">
-            <h2 className="text-3xl font-bold tracking-tight text-slate-900">완벽한 문서 호환성</h2>
-            <p className="text-slate-600">자주 쓰이는 주요 문서 포맷을 제약 없이 자유롭게 다룰 수 있습니다.</p>
-          </div>
-   <div className="grid grid-cols-3 gap-8">
-  <div className="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
-    <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">HWP</div>
-    <h3 className="text-xl font-bold text-slate-900">한글 문서 (HWP/HWPX)</h3>
-    <p className="text-slate-600 text-sm leading-relaxed">공공기관 및 국내 업무 환경에서 필수적인 HWP 포맷을 완벽하게 지원하여 호환성 문제를 해결합니다. HWP와 개방형 문서 포맷인 HWPX를 모두 지원합니다.</p>
-  </div>
-  <div className="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
-    <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">DOCX</div>
-    <h3 className="text-xl font-bold text-slate-900">MS Word (DOCX)</h3>
-    <p className="text-slate-600 text-sm leading-relaxed">전 세계 표준인 마이크로소프트 워드 문서 포맷과 뛰어난 호환성을 자랑합니다.</p>
-  </div>
-  <div className="bg-white p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
-    <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">ODT</div>
-    <h3 className="text-xl font-bold text-slate-900">오픈 문서 (ODT)</h3>
-    <p className="text-slate-600 text-sm leading-relaxed">개방형 오피스 문서 표준 포맷인 ODT를 지원하여 오픈소스 생태계와 발맞춰 나갑니다.</p>
-  </div>
-</div>
+{/* 문서 포맷 지원 섹션 */}
+<section id="formats" className="py-14 md:py-20 bg-slate-50 border-y border-slate-100">
+  <div className="max-w-7xl mx-auto px-4 sm:px-6">
+    <div className="text-center max-w-2xl mx-auto mb-10 md:mb-16 space-y-3">
+      <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900">완벽한 문서 호환성</h2>
+      <p className="text-sm sm:text-base text-slate-600">
+        자주 쓰이는 주요 문서 포맷을 제약 없이 자유롭게 다룰 수 있습니다.
+      </p>
+    </div>
+
+    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6 md:gap-8">
+      <div className="bg-white p-6 md:p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
+        <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">
+          HWP
         </div>
-      </section>
+        <h3 className="text-xl font-bold text-slate-900">한글 문서 (HWP/HWPX)</h3>
+        <p className="text-slate-600 text-sm leading-relaxed">
+          공공기관 및 국내 업무 환경에서 필수적인 HWP 포맷을 완벽하게 지원하여 호환성 문제를 해결합니다. HWP와 개방형 문서 포맷인 HWPX를 모두 지원합니다.
+        </p>
+      </div>
+
+      <div className="bg-white p-6 md:p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
+        <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">
+          DOCX
+        </div>
+        <h3 className="text-xl font-bold text-slate-900">MS Word (DOCX)</h3>
+        <p className="text-slate-600 text-sm leading-relaxed">
+          전 세계 표준인 마이크로소프트 워드 문서 포맷과 뛰어난 호환성을 자랑합니다.
+        </p>
+      </div>
+
+      <div className="bg-white p-6 md:p-8 rounded-2xl border border-slate-200/80 shadow-sm space-y-4">
+        <div className="w-12 h-12 bg-emerald-50 text-emerald-600 rounded-xl flex items-center justify-center font-bold text-lg">
+          ODT
+        </div>
+        <h3 className="text-xl font-bold text-slate-900">오픈 문서 (ODT)</h3>
+        <p className="text-slate-600 text-sm leading-relaxed">
+          개방형 오피스 문서 표준 포맷인 ODT를 지원하여 오픈소스 생태계와 발맞춰 나갑니다.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
 
       {/* 주요 특징 섹션 */}
       <section id="features" className="py-20 bg-white">
